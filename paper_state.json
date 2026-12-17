@@ -3,31 +3,34 @@
   "equity": 1000.0,
   "peak_equity": 1000.0,
   "max_dd_pct": 0.0,
-  "positions": {},
-  "pendings": {
+  "positions": {
     "DOGE": {
       "side": 1,
-      "lim": 0.047426471011818704,
+      "ent": 0.047426471011818704,
+      "sl": 0.04712180862998669,
+      "tp": 0.047974863299116335,
       "dist": 0.0003046623818320179,
-      "age": 2,
-      "placed_at": "12-17 19:15"
+      "age": 0,
+      "opened_at": "12-17 19:30"
     }
   },
+  "pendings": {},
   "trades": [],
   "last_bar_ts": {
-    "SOL": 1797535500000,
-    "ETH": 1797535500000,
-    "SUI": 1797535500000,
-    "DOGE": 1797535500000,
-    "BTC": 1797535500000,
-    "AVAX": 1797535500000,
-    "LINK": 1797535500000,
-    "XRP": 1797535500000
+    "SOL": 1797535800000,
+    "ETH": 1797535800000,
+    "SUI": 1797535800000,
+    "DOGE": 1797535800000,
+    "BTC": 1797535800000,
+    "AVAX": 1797535800000,
+    "LINK": 1797535800000,
+    "XRP": 1797535800000
   },
   "last_exit_ts": {},
-  "last_run_utc": "2026-12-17 19:30 UTC",
+  "last_run_utc": "2026-12-17 19:35 UTC",
   "last_source": "Hyperliquid",
   "logs": [
+    "[12-17 19:30] FILLED DOGE LONG @ 0.0474265 | SL=0.0471218 TP=0.0479749",
     "[12-17 19:15] NEW LIMIT DOGE LONG @ 0.0474265 | ADX=38.5 | Exp=30m",
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ]
