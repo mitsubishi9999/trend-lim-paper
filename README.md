@@ -1,5 +1,5 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 21:00 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 21:05 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -8,8 +8,8 @@
 ## Open Positions
 | Symbol | Side | Entry | Live | SL | TP | Unrealized | Age |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **DOGE** | LONG | 0.0474265 | 0.047367 | 0.0471218 | 0.0479749 | **-0.20R** | 85m |
-| **ETH** | LONG | 1487.3 | 1490.3 | 1476.44 | 1506.86 | **+0.28R** | 65m |
+| **DOGE** | LONG | 0.0474265 | 0.04741 | 0.0471218 | 0.0479749 | **-0.05R** | 90m |
+| **ETH** | LONG | 1487.3 | 1493.7 | 1476.44 | 1506.86 | **+0.59R** | 70m |
 
 ## Pending Limit Orders (EMA20 Pullback)
 _No pending limit orders._
@@ -17,14 +17,14 @@ _No pending limit orders._
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 58.022 | BULL | 9 > 20 | 16.6 | Wait ADX>25 |
-| **ETH** | 1490.3 | BULL | 9 > 20 | 26.0 | TREND READY |
-| **SUI** | 0.57933 | BULL | 9 > 20 | 17.6 | Wait ADX>25 |
-| **DOGE** | 0.047367 | BULL | 9 < 20 | 14.8 | Wait ADX>25 |
-| **BTC** | 46115 | BULL | 9 > 20 | 25.3 | TREND READY |
-| **AVAX** | 6.047 | BULL | 9 < 20 | 22.1 | Wait ADX>25 |
-| **LINK** | 7.6451 | BULL | 9 > 20 | 16.4 | Wait ADX>25 |
-| **XRP** | 0.78893 | BULL | 9 > 20 | 40.0 | TREND READY |
+| **SOL** | 58.116 | BULL | 9 > 20 | 16.9 | Wait ADX>25 |
+| **ETH** | 1493.7 | BULL | 9 > 20 | 27.0 | TREND READY |
+| **SUI** | 0.5803 | BULL | 9 > 20 | 19.6 | Wait ADX>25 |
+| **DOGE** | 0.04741 | BULL | 9 < 20 | 14.9 | Wait ADX>25 |
+| **BTC** | 46191 | BULL | 9 > 20 | 25.6 | TREND READY |
+| **AVAX** | 6.0532 | BULL | 9 > 20 | 22.6 | Wait ADX>25 |
+| **LINK** | 7.6549 | BULL | 9 > 20 | 16.1 | Wait ADX>25 |
+| **XRP** | 0.79064 | BULL | 9 > 20 | 39.6 | TREND READY |
 
 ## Recent Closed Trades (Last 20)
 _No closed trades yet._
