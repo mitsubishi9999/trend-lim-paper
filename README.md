@@ -1,14 +1,12 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 22:20 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 22:25 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$989.23** | **-1.08%** | **-1.08R** | 1 | 0.0% | -1.08% | 1 / 0 (Max 3) |
+| **$978.66** | **-2.13%** | **-2.15R** | 2 | 0.0% | -2.13% | 0 / 0 (Max 3) |
 
 ## Open Positions
-| Symbol | Side | Entry | Live | SL | TP | Unrealized | Age |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **ETH** | LONG | 1487.3 | 1481.2 | 1476.44 | 1506.86 | **-0.56R** | 145m |
+_No open positions._
 
 ## Pending Limit Orders (EMA20 Pullback)
 _No pending limit orders._
@@ -16,22 +14,24 @@ _No pending limit orders._
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 57.517 | BULL | 9 < 20 | 16.0 | Wait ADX>25 |
-| **ETH** | 1481.2 | BULL | 9 < 20 | 21.8 | Wait ADX>25 |
-| **SUI** | 0.57537 | BULL | 9 < 20 | 17.8 | Wait ADX>25 |
-| **DOGE** | 0.046887 | BULL | 9 < 20 | 15.8 | Wait ADX>25 |
-| **BTC** | 45787 | BULL | 9 < 20 | 15.8 | Wait ADX>25 |
-| **AVAX** | 6 | BULL | 9 < 20 | 15.9 | Wait ADX>25 |
-| **LINK** | 7.6337 | BULL | 9 > 20 | 12.7 | Wait ADX>25 |
-| **XRP** | 0.77672 | BULL | 9 < 20 | 19.7 | Wait ADX>25 |
+| **SOL** | 57.232 | BULL | 9 < 20 | 19.0 | Wait ADX>25 |
+| **ETH** | 1475.6 | BULL | 9 < 20 | 23.9 | Wait ADX>25 |
+| **SUI** | 0.57217 | BULL | 9 < 20 | 19.5 | Wait ADX>25 |
+| **DOGE** | 0.046674 | BULL | 9 < 20 | 18.7 | Wait ADX>25 |
+| **BTC** | 45643 | BULL | 9 < 20 | 16.6 | Wait ADX>25 |
+| **AVAX** | 5.9794 | BULL | 9 < 20 | 18.4 | Wait ADX>25 |
+| **LINK** | 7.6015 | BULL | 9 < 20 | 13.8 | Wait ADX>25 |
+| **XRP** | 0.77255 | BULL | 9 < 20 | 20.4 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| 12-17 22:20 | **ETH** | LONG | 1487.3 | 1475.7 | **-1.07R** | $-10.56 | SL |
 | 12-17 21:35 | **DOGE** | LONG | 0.047426 | 0.047098 | **-1.08R** | $-10.77 | SL |
 
 ## Activity Log
 ```text
+[12-17 22:20] CLOSE ETH LONG (SL) | Entry=1487.3 Exit=1475.7 | -1.07R ($-10.56) | Eq=$978.66
 [12-17 21:35] CLOSE DOGE LONG (SL) | Entry=0.0474265 Exit=0.0470982 | -1.08R ($-10.77) | Eq=$989.23
 [12-17 19:50] FILLED ETH LONG @ 1487.3 | SL=1476.44 TP=1506.86
 [12-17 19:40] NEW LIMIT ETH LONG @ 1487.3 | ADX=27.2 | Exp=30m
