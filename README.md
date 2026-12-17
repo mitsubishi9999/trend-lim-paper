@@ -1,5 +1,5 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 22:15 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 22:20 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -8,7 +8,7 @@
 ## Open Positions
 | Symbol | Side | Entry | Live | SL | TP | Unrealized | Age |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **ETH** | LONG | 1487.3 | 1487.3 | 1476.44 | 1506.86 | **-0.00R** | 140m |
+| **ETH** | LONG | 1487.3 | 1481.2 | 1476.44 | 1506.86 | **-0.56R** | 145m |
 
 ## Pending Limit Orders (EMA20 Pullback)
 _No pending limit orders._
@@ -16,14 +16,14 @@ _No pending limit orders._
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 57.708 | BULL | 9 < 20 | 13.9 | Wait ADX>25 |
-| **ETH** | 1487.3 | BULL | 9 < 20 | 21.3 | Wait ADX>25 |
-| **SUI** | 0.57707 | BULL | 9 > 20 | 18.2 | Wait ADX>25 |
-| **DOGE** | 0.047085 | BULL | 9 < 20 | 13.8 | Wait ADX>25 |
-| **BTC** | 45849 | BULL | 9 < 20 | 16.3 | Wait ADX>25 |
-| **AVAX** | 6.0161 | BULL | 9 < 20 | 14.5 | Wait ADX>25 |
-| **LINK** | 7.6482 | BULL | 9 > 20 | 12.9 | Wait ADX>25 |
-| **XRP** | 0.77836 | BULL | 9 < 20 | 20.6 | Wait ADX>25 |
+| **SOL** | 57.517 | BULL | 9 < 20 | 16.0 | Wait ADX>25 |
+| **ETH** | 1481.2 | BULL | 9 < 20 | 21.8 | Wait ADX>25 |
+| **SUI** | 0.57537 | BULL | 9 < 20 | 17.8 | Wait ADX>25 |
+| **DOGE** | 0.046887 | BULL | 9 < 20 | 15.8 | Wait ADX>25 |
+| **BTC** | 45787 | BULL | 9 < 20 | 15.8 | Wait ADX>25 |
+| **AVAX** | 6 | BULL | 9 < 20 | 15.9 | Wait ADX>25 |
+| **LINK** | 7.6337 | BULL | 9 > 20 | 12.7 | Wait ADX>25 |
+| **XRP** | 0.77672 | BULL | 9 < 20 | 19.7 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
