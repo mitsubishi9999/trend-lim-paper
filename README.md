@@ -1,5 +1,5 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 22:50 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 22:55 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -14,14 +14,14 @@ _No pending limit orders._
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 57.39 | BULL | 9 < 20 | 31.3 | TREND READY |
-| **ETH** | 1475.2 | BULL | 9 < 20 | 33.0 | TREND READY |
-| **SUI** | 0.57258 | BULL | 9 < 20 | 27.9 | TREND READY |
-| **DOGE** | 0.046749 | BULL | 9 < 20 | 30.0 | TREND READY |
-| **BTC** | 45798 | BULL | 9 < 20 | 18.6 | Wait ADX>25 |
-| **AVAX** | 6.0025 | BULL | 9 < 20 | 25.9 | TREND READY |
-| **LINK** | 7.6019 | BULL | 9 < 20 | 18.6 | Wait ADX>25 |
-| **XRP** | 0.77459 | BULL | 9 < 20 | 24.6 | Wait ADX>25 |
+| **SOL** | 57.397 | BULL | 9 < 20 | 32.4 | TREND READY |
+| **ETH** | 1475.4 | BULL | 9 < 20 | 34.5 | TREND READY |
+| **SUI** | 0.5716 | BULL | 9 < 20 | 28.7 | TREND READY |
+| **DOGE** | 0.04675 | BULL | 9 < 20 | 30.8 | TREND READY |
+| **BTC** | 45752 | BULL | 9 < 20 | 18.3 | Wait ADX>25 |
+| **AVAX** | 6.0045 | BULL | 9 < 20 | 26.0 | TREND READY |
+| **LINK** | 7.5928 | BULL | 9 < 20 | 19.8 | Wait ADX>25 |
+| **XRP** | 0.77471 | BULL | 9 < 20 | 24.4 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
