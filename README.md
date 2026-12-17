@@ -1,5 +1,5 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 21:50 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-17 21:55 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -8,7 +8,7 @@
 ## Open Positions
 | Symbol | Side | Entry | Live | SL | TP | Unrealized | Age |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **ETH** | LONG | 1487.3 | 1492 | 1476.44 | 1506.86 | **+0.43R** | 115m |
+| **ETH** | LONG | 1487.3 | 1490.8 | 1476.44 | 1506.86 | **+0.32R** | 120m |
 
 ## Pending Limit Orders (EMA20 Pullback)
 _No pending limit orders._
@@ -16,14 +16,14 @@ _No pending limit orders._
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 57.874 | BULL | 9 < 20 | 14.6 | Wait ADX>25 |
-| **ETH** | 1492 | BULL | 9 > 20 | 26.3 | TREND READY |
-| **SUI** | 0.57789 | BULL | 9 > 20 | 22.2 | Wait ADX>25 |
-| **DOGE** | 0.047151 | BULL | 9 < 20 | 13.0 | Wait ADX>25 |
-| **BTC** | 45983 | BULL | 9 < 20 | 18.1 | Wait ADX>25 |
-| **AVAX** | 6.0287 | BULL | 9 < 20 | 15.5 | Wait ADX>25 |
-| **LINK** | 7.6554 | BULL | 9 > 20 | 13.0 | Wait ADX>25 |
-| **XRP** | 0.77946 | BULL | 9 < 20 | 25.8 | TREND READY |
+| **SOL** | 57.903 | BULL | 9 < 20 | 13.9 | Wait ADX>25 |
+| **ETH** | 1490.8 | BULL | 9 > 20 | 25.9 | TREND READY |
+| **SUI** | 0.57766 | BULL | 9 > 20 | 22.3 | Wait ADX>25 |
+| **DOGE** | 0.047158 | BULL | 9 < 20 | 12.7 | Wait ADX>25 |
+| **BTC** | 45957 | BULL | 9 < 20 | 16.9 | Wait ADX>25 |
+| **AVAX** | 6.036 | BULL | 9 < 20 | 15.3 | Wait ADX>25 |
+| **LINK** | 7.665 | BULL | 9 > 20 | 13.5 | Wait ADX>25 |
+| **XRP** | 0.7806 | BULL | 9 < 20 | 24.1 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
