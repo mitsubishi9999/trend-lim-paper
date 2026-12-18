@@ -1,47 +1,32 @@
-# TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 04:55 UTC` | **Started:** `2026-12-17 07:21 UTC`
+# DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-| Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$978.66** | **-2.13%** | **-2.15R** | 2 | 0.0% | -2.13% | 0 / 0 (Max 3) |
+Feed: Hyperliquid | Last Update: 2026-12-18 05:00 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+
+| Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| $978.66 | -2.13% | +0.00R | +0.00R | +0.00R | 0 | 0.0% | -2.13% | 0 / 0 (Max 4) |
 
 ## Open Positions
-_No open positions._
 
-## Pending Limit Orders (EMA20 Pullback)
-_No pending limit orders._
+| Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| — | — | — | — | — | — | — | — |
 
-## 8-Symbol Scanner (Last Closed 5m Bar)
+## Pending Limit Orders (5m EMA20 Pullback)
+
+| Symbol | Side | Entry | SL | TP |
+| :--- | :--- | :--- | :--- | :--- |
+| No pending limit orders | — | — | — | — |
+
+## 8-Symbol Scanner (5m TREND_LIM)
+
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 55.46 | BEAR | 9 < 20 | 18.7 | Wait ADX>25 |
-| **ETH** | 1425.4 | BEAR | 9 < 20 | 20.2 | Wait ADX>25 |
-| **SUI** | 0.56398 | MIXED | 9 > 20 | 17.6 | Wait ADX>25 |
-| **DOGE** | 0.045616 | BEAR | 9 < 20 | 16.3 | Wait ADX>25 |
-| **BTC** | 44611 | BEAR | 9 < 20 | 16.9 | Wait ADX>25 |
-| **AVAX** | 5.9054 | BEAR | 9 < 20 | 16.0 | Wait ADX>25 |
-| **LINK** | 7.5211 | BULL | 9 > 20 | 15.7 | Wait ADX>25 |
-| **XRP** | 0.76233 | BEAR | 9 < 20 | 17.2 | Wait ADX>25 |
-
-## Recent Closed Trades (Last 20)
-| Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| 12-17 22:20 | **ETH** | LONG | 1487.3 | 1475.7 | **-1.07R** | $-10.56 | SL |
-| 12-17 21:35 | **DOGE** | LONG | 0.047426 | 0.047098 | **-1.08R** | $-10.77 | SL |
-
-## Activity Log
-```text
-[12-18 01:15] EXPIRED LIMIT SUI LONG @ 0.566347
-[12-18 01:05] EXPIRED LIMIT XRP LONG @ 0.769891
-[12-18 01:05] EXPIRED LIMIT AVAX LONG @ 5.96044
-[12-18 00:40] NEW LIMIT SUI LONG @ 0.566347 | ADX=31.4 | Exp=30m
-[12-18 00:30] NEW LIMIT XRP LONG @ 0.769891 | ADX=26.0 | Exp=30m
-[12-18 00:30] NEW LIMIT AVAX LONG @ 5.96044 | ADX=32.6 | Exp=30m
-[12-17 22:20] CLOSE ETH LONG (SL) | Entry=1487.3 Exit=1475.7 | -1.07R ($-10.56) | Eq=$978.66
-[12-17 21:35] CLOSE DOGE LONG (SL) | Entry=0.0474265 Exit=0.0470982 | -1.08R ($-10.77) | Eq=$989.23
-[12-17 19:50] FILLED ETH LONG @ 1487.3 | SL=1476.44 TP=1506.86
-[12-17 19:40] NEW LIMIT ETH LONG @ 1487.3 | ADX=27.2 | Exp=30m
-[12-17 19:30] FILLED DOGE LONG @ 0.0474265 | SL=0.0471218 TP=0.0479749
-[12-17 19:15] NEW LIMIT DOGE LONG @ 0.0474265 | ADX=38.5 | Exp=30m
-[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols).
-```
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| BTC | 44622.0 | BEAR | 9 < 20 | 17.6 | Wait ADX>25 |
+| ETH | 1426.4 | BEAR | 9 < 20 | 20.8 | Wait ADX>25 |
+| SOL | 55.509 | BEAR | 9 < 20 | 19.2 | Wait ADX>25 |
+| DOGE | 0.045625 | BEAR | 9 < 20 | 17.1 | Wait ADX>25 |
+| SUI | 0.564150 | BEAR | 9 > 20 | 16.4 | Wait ADX>25 |
+| AVAX | 5.9048 | BEAR | 9 < 20 | 16.8 | Wait ADX>25 |
+| LINK | 7.5275 | BULL | 9 < 20 | 14.8 | Wait ADX>25 |
+| XRP | 0.761900 | BEAR | 9 < 20 | 18.2 | Wait ADX>25 |
