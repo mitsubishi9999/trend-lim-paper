@@ -1,5 +1,5 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 04:21 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 04:25 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -14,14 +14,14 @@ _No pending limit orders._
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 55.596 | BEAR | 9 < 20 | 24.3 | Wait ADX>25 |
-| **ETH** | 1427.7 | BEAR | 9 < 20 | 24.5 | Wait ADX>25 |
-| **SUI** | 0.56394 | BEAR | 9 > 20 | 17.9 | Wait ADX>25 |
-| **DOGE** | 0.045823 | BEAR | 9 < 20 | 21.1 | Wait ADX>25 |
-| **BTC** | 44712 | BEAR | 9 > 20 | 21.2 | Wait ADX>25 |
-| **AVAX** | 5.9118 | BEAR | 9 < 20 | 20.3 | Wait ADX>25 |
-| **LINK** | 7.5369 | BULL | 9 > 20 | 16.1 | Wait ADX>25 |
-| **XRP** | 0.76423 | BEAR | 9 > 20 | 21.2 | Wait ADX>25 |
+| **SOL** | 55.683 | BEAR | 9 > 20 | 22.9 | Wait ADX>25 |
+| **ETH** | 1429.8 | BEAR | 9 < 20 | 23.3 | Wait ADX>25 |
+| **SUI** | 0.56472 | MIXED | 9 > 20 | 17.3 | Wait ADX>25 |
+| **DOGE** | 0.045818 | BEAR | 9 < 20 | 19.7 | Wait ADX>25 |
+| **BTC** | 44779 | BEAR | 9 > 20 | 20.1 | Wait ADX>25 |
+| **AVAX** | 5.9168 | BEAR | 9 < 20 | 19.3 | Wait ADX>25 |
+| **LINK** | 7.5342 | BULL | 9 > 20 | 15.2 | Wait ADX>25 |
+| **XRP** | 0.76466 | BEAR | 9 < 20 | 20.0 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
