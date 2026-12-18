@@ -13,7 +13,7 @@
       "sl_dist": 1.4703738311215804,
       "best_px": 54.942,
       "entry_ts": 1797584400000,
-      "hours_held": 10,
+      "hours_held": 11,
       "risk_mult": 0.75
     }
   },
@@ -96,5 +96,5 @@
   "daily_r": {
     "20805": 0.0
   },
-  "last_update_utc": "2026-12-18 10:50 UTC"
+  "last_update_utc": "2026-12-18 10:55 UTC"
 }
