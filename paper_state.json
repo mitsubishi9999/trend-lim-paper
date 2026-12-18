@@ -1,8 +1,8 @@
 {
   "started_at": "2026-12-17 07:21 UTC",
-  "equity": 978.6623496384658,
+  "equity": 974.2209444584754,
   "peak_equity": 1000.0,
-  "max_dd_pct": -2.13376503615342,
+  "max_dd_pct": 2.57790555415246,
   "positions": {
     "SOL": {
       "engine": "1h_DON",
@@ -13,19 +13,7 @@
       "sl_dist": 1.4703738311215804,
       "best_px": 54.654,
       "entry_ts": 1797584400000,
-      "hours_held": 56,
-      "risk_mult": 0.75
-    },
-    "BTC": {
-      "engine": "1h_DON",
-      "side": -1,
-      "entry": 44070.0,
-      "sl": 44956.7044277814,
-      "tp": null,
-      "sl_dist": 1152.7044277813975,
-      "best_px": 43804.0,
-      "entry_ts": 1797598800000,
-      "hours_held": 8,
+      "hours_held": 57,
       "risk_mult": 0.75
     },
     "XRP": {
@@ -37,7 +25,7 @@
       "sl_dist": 0.01866891953563084,
       "best_px": 0.74973,
       "entry_ts": 1797598800000,
-      "hours_held": 8,
+      "hours_held": 9,
       "risk_mult": 0.75
     }
   },
@@ -97,7 +85,19 @@
   ],
   "started_utc": "2026-12-18 05:00 UTC",
   "pending": {},
-  "closed_trades": [],
+  "closed_trades": [
+    {
+      "time_utc": "2026-12-18 14:45 UTC",
+      "symbol": "BTC",
+      "engine": "1h_DON",
+      "side": "SHORT",
+      "entry": 44070.0,
+      "exit": 45000.0,
+      "r": -0.605,
+      "reason": "SL",
+      "bar_ts": 1797605100000
+    }
+  ],
   "last_1h_bar_ts": {
     "BTC": 1797598800000,
     "ETH": 1797598800000,
@@ -109,7 +109,7 @@
     "XRP": 1797598800000
   },
   "daily_r": {
-    "20805": 0.0
+    "20805": -0.6050987427388247
   },
-  "last_update_utc": "2026-12-18 14:40 UTC"
+  "last_update_utc": "2026-12-18 14:45 UTC"
 }
