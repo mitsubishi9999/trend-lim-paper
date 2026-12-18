@@ -1,5 +1,5 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 00:55 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 01:01 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -11,21 +11,21 @@ _No open positions._
 ## Pending Limit Orders (EMA20 Pullback)
 | Symbol | Side | Limit Price | Live | Bars Left | Placed |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **AVAX** | LONG | 5.96044 | 5.9773 | 2 | 12-18 00:30 |
-| **XRP** | LONG | 0.769891 | 0.77237 | 2 | 12-18 00:30 |
-| **SUI** | LONG | 0.566347 | 0.56857 | 4 | 12-18 00:40 |
+| **AVAX** | LONG | 5.96044 | 5.9916 | 1 | 12-18 00:30 |
+| **XRP** | LONG | 0.769891 | 0.77365 | 1 | 12-18 00:30 |
+| **SUI** | LONG | 0.566347 | 0.57043 | 3 | 12-18 00:40 |
 
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 56.428 | BEAR | 9 < 20 | 41.1 | TREND READY |
-| **ETH** | 1450.4 | BEAR | 9 < 20 | 40.0 | TREND READY |
-| **SUI** | 0.56857 | BULL | 9 > 20 | 28.1 | TREND READY |
-| **DOGE** | 0.046298 | BEAR | 9 < 20 | 28.7 | TREND READY |
-| **BTC** | 45202 | BEAR | 9 < 20 | 28.5 | TREND READY |
-| **AVAX** | 5.9773 | BULL | 9 > 20 | 25.8 | TREND READY |
-| **LINK** | 7.5564 | BULL | 9 > 20 | 26.3 | TREND READY |
-| **XRP** | 0.77237 | BULL | 9 > 20 | 21.6 | Wait ADX>25 |
+| **SOL** | 56.53 | BEAR | 9 < 20 | 39.9 | TREND READY |
+| **ETH** | 1453.4 | BEAR | 9 < 20 | 38.4 | TREND READY |
+| **SUI** | 0.57043 | BULL | 9 > 20 | 26.6 | TREND READY |
+| **DOGE** | 0.046339 | BEAR | 9 > 20 | 26.9 | TREND READY |
+| **BTC** | 45322 | BEAR | 9 < 20 | 27.6 | TREND READY |
+| **AVAX** | 5.9916 | BULL | 9 > 20 | 24.1 | Wait ADX>25 |
+| **LINK** | 7.5778 | BULL | 9 > 20 | 25.6 | TREND READY |
+| **XRP** | 0.77365 | BULL | 9 > 20 | 20.8 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
