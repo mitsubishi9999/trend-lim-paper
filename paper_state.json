@@ -1,22 +1,9 @@
 {
   "started_at": "2026-12-17 07:21 UTC",
-  "equity": 969.4355554489443,
+  "equity": 963.3629260704117,
   "peak_equity": 1000.0,
-  "max_dd_pct": 3.0564444551055656,
-  "positions": {
-    "XRP": {
-      "engine": "1h_DON",
-      "side": -1,
-      "entry": 0.74989,
-      "sl": 0.7683989195356309,
-      "tp": null,
-      "sl_dist": 0.01866891953563084,
-      "best_px": 0.74776,
-      "entry_ts": 1797598800000,
-      "hours_held": 28,
-      "risk_mult": 0.75
-    }
-  },
+  "max_dd_pct": 3.663707392958827,
+  "positions": {},
   "pendings": {},
   "trades": [
     {
@@ -95,6 +82,17 @@
       "r": -0.655,
       "reason": "SL",
       "bar_ts": 1797605400000
+    },
+    {
+      "time_utc": "2026-12-18 16:30 UTC",
+      "symbol": "XRP",
+      "engine": "1h_DON",
+      "side": "SHORT",
+      "entry": 0.74989,
+      "exit": 0.77068,
+      "r": -0.835,
+      "reason": "SL",
+      "bar_ts": 1797611400000
     }
   ],
   "last_1h_bar_ts": {
@@ -108,7 +106,7 @@
     "XRP": 1797606000000
   },
   "daily_r": {
-    "20805": -1.2600342289514952
+    "20805": -2.0952459277453523
   },
-  "last_update_utc": "2026-12-18 16:25 UTC"
+  "last_update_utc": "2026-12-18 16:30 UTC"
 }
