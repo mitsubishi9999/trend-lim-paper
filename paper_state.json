@@ -13,7 +13,7 @@
       "sl_dist": 1.4703738311215804,
       "best_px": 54.654,
       "entry_ts": 1797584400000,
-      "hours_held": 51,
+      "hours_held": 52,
       "risk_mult": 0.75
     },
     "BTC": {
@@ -25,7 +25,7 @@
       "sl_dist": 1152.7044277813975,
       "best_px": 43804.0,
       "entry_ts": 1797598800000,
-      "hours_held": 3,
+      "hours_held": 4,
       "risk_mult": 0.75
     },
     "XRP": {
@@ -37,7 +37,7 @@
       "sl_dist": 0.01866891953563084,
       "best_px": 0.74973,
       "entry_ts": 1797598800000,
-      "hours_held": 3,
+      "hours_held": 4,
       "risk_mult": 0.75
     }
   },
@@ -111,5 +111,5 @@
   "daily_r": {
     "20805": 0.0
   },
-  "last_update_utc": "2026-12-18 14:15 UTC"
+  "last_update_utc": "2026-12-18 14:20 UTC"
 }
