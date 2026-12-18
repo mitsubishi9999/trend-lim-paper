@@ -13,31 +13,31 @@
       "sl_dist": 1.4703738311215804,
       "best_px": 54.654,
       "entry_ts": 1797584400000,
-      "hours_held": 48,
+      "hours_held": 49,
       "risk_mult": 0.75
     },
     "BTC": {
       "engine": "1h_DON",
       "side": -1,
       "entry": 44070.0,
-      "sl": 45222.7044277814,
+      "sl": 44956.7044277814,
       "tp": null,
       "sl_dist": 1152.7044277813975,
-      "best_px": 44070.0,
+      "best_px": 43804.0,
       "entry_ts": 1797598800000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     },
     "XRP": {
       "engine": "1h_DON",
       "side": -1,
       "entry": 0.74989,
-      "sl": 0.7685589195356308,
+      "sl": 0.7683989195356309,
       "tp": null,
       "sl_dist": 0.01866891953563084,
-      "best_px": 0.74989,
+      "best_px": 0.74973,
       "entry_ts": 1797598800000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -111,5 +111,5 @@
   "daily_r": {
     "20805": 0.0
   },
-  "last_update_utc": "2026-12-18 14:01 UTC"
+  "last_update_utc": "2026-12-18 14:05 UTC"
 }
