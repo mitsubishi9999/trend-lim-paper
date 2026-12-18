@@ -1,21 +1,9 @@
 {
   "started_at": "2026-12-17 07:21 UTC",
-  "equity": 974.2209444584754,
+  "equity": 969.4355554489443,
   "peak_equity": 1000.0,
-  "max_dd_pct": 2.57790555415246,
+  "max_dd_pct": 3.0564444551055656,
   "positions": {
-    "SOL": {
-      "engine": "1h_DON",
-      "side": -1,
-      "entry": 54.942,
-      "sl": 56.01092730869074,
-      "tp": null,
-      "sl_dist": 1.4703738311215804,
-      "best_px": 54.654,
-      "entry_ts": 1797584400000,
-      "hours_held": 57,
-      "risk_mult": 0.75
-    },
     "XRP": {
       "engine": "1h_DON",
       "side": -1,
@@ -25,7 +13,7 @@
       "sl_dist": 0.01866891953563084,
       "best_px": 0.74973,
       "entry_ts": 1797598800000,
-      "hours_held": 9,
+      "hours_held": 10,
       "risk_mult": 0.75
     }
   },
@@ -96,6 +84,17 @@
       "r": -0.605,
       "reason": "SL",
       "bar_ts": 1797605100000
+    },
+    {
+      "time_utc": "2026-12-18 14:50 UTC",
+      "symbol": "SOL",
+      "engine": "1h_DON",
+      "side": "SHORT",
+      "entry": 54.942,
+      "exit": 56.226,
+      "r": -0.655,
+      "reason": "SL",
+      "bar_ts": 1797605400000
     }
   ],
   "last_1h_bar_ts": {
@@ -109,7 +108,7 @@
     "XRP": 1797598800000
   },
   "daily_r": {
-    "20805": -0.6050987427388247
+    "20805": -1.2600342289514952
   },
-  "last_update_utc": "2026-12-18 14:45 UTC"
+  "last_update_utc": "2026-12-18 14:50 UTC"
 }
