@@ -8,12 +8,12 @@
       "engine": "1h_DON",
       "side": 1,
       "entry": 7.7828,
-      "sl": 7.53778786507928,
+      "sl": 7.59628786507928,
       "tp": null,
       "sl_dist": 0.24501213492071958,
-      "best_px": 7.7828,
+      "best_px": 7.8413,
       "entry_ts": 1797609600000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -121,5 +121,5 @@
   "daily_r": {
     "20805": -2.0952459277453523
   },
-  "last_update_utc": "2026-12-18 17:00 UTC"
+  "last_update_utc": "2026-12-18 17:05 UTC"
 }
