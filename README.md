@@ -1,9 +1,9 @@
 # TREND_LIM (5m) — Live Paper Trading Dashboard
-**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 01:05 UTC` | **Started:** `2026-12-17 07:21 UTC`
+**Feed:** `Hyperliquid` | **Last Update:** `2026-12-18 01:11 UTC` | **Started:** `2026-12-17 07:21 UTC`
 
 | Equity | Return | Total R | Trades | Win% | MaxDD | Open / Pending |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$978.66** | **-2.13%** | **-2.15R** | 2 | 0.0% | -2.13% | 0 / 3 (Max 3) |
+| **$978.66** | **-2.13%** | **-2.15R** | 2 | 0.0% | -2.13% | 0 / 1 (Max 3) |
 
 ## Open Positions
 _No open positions._
@@ -11,21 +11,19 @@ _No open positions._
 ## Pending Limit Orders (EMA20 Pullback)
 | Symbol | Side | Limit Price | Live | Bars Left | Placed |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **AVAX** | LONG | 5.96044 | 5.9924 | 0 | 12-18 00:30 |
-| **XRP** | LONG | 0.769891 | 0.77392 | 0 | 12-18 00:30 |
-| **SUI** | LONG | 0.566347 | 0.5697 | 2 | 12-18 00:40 |
+| **SUI** | LONG | 0.566347 | 0.56898 | 1 | 12-18 00:40 |
 
 ## 8-Symbol Scanner (Last Closed 5m Bar)
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **SOL** | 56.504 | BEAR | 9 < 20 | 37.8 | TREND READY |
-| **ETH** | 1453.3 | BEAR | 9 < 20 | 35.9 | TREND READY |
-| **SUI** | 0.5697 | BULL | 9 > 20 | 26.1 | TREND READY |
-| **DOGE** | 0.046343 | BEAR | 9 > 20 | 25.8 | TREND READY |
-| **BTC** | 45263 | BEAR | 9 < 20 | 25.8 | TREND READY |
-| **AVAX** | 5.9924 | BULL | 9 > 20 | 23.4 | Wait ADX>25 |
-| **LINK** | 7.5836 | BULL | 9 > 20 | 25.7 | TREND READY |
-| **XRP** | 0.77392 | BULL | 9 > 20 | 20.9 | Wait ADX>25 |
+| **SOL** | 56.335 | BEAR | 9 < 20 | 36.2 | TREND READY |
+| **ETH** | 1447.9 | BEAR | 9 < 20 | 33.8 | TREND READY |
+| **SUI** | 0.56898 | BULL | 9 > 20 | 25.6 | TREND READY |
+| **DOGE** | 0.046253 | BEAR | 9 > 20 | 24.8 | Wait ADX>25 |
+| **BTC** | 45163 | BEAR | 9 < 20 | 24.5 | Wait ADX>25 |
+| **AVAX** | 5.9773 | BULL | 9 > 20 | 22.5 | Wait ADX>25 |
+| **LINK** | 7.5621 | BULL | 9 > 20 | 25.7 | TREND READY |
+| **XRP** | 0.77147 | BULL | 9 > 20 | 20.9 | Wait ADX>25 |
 
 ## Recent Closed Trades (Last 20)
 | Time (UTC) | Symbol | Side | Entry | Exit | R | PnL | Reason |
@@ -35,6 +33,8 @@ _No open positions._
 
 ## Activity Log
 ```text
+[12-18 01:05] EXPIRED LIMIT XRP LONG @ 0.769891
+[12-18 01:05] EXPIRED LIMIT AVAX LONG @ 5.96044
 [12-18 00:40] NEW LIMIT SUI LONG @ 0.566347 | ADX=31.4 | Exp=30m
 [12-18 00:30] NEW LIMIT XRP LONG @ 0.769891 | ADX=26.0 | Exp=30m
 [12-18 00:30] NEW LIMIT AVAX LONG @ 5.96044 | ADX=32.6 | Exp=30m
