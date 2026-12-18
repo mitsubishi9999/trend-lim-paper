@@ -13,7 +13,7 @@
       "sl_dist": 0.24501213492071958,
       "best_px": 7.8609,
       "entry_ts": 1797609600000,
-      "hours_held": 61,
+      "hours_held": 62,
       "risk_mult": 0.75
     },
     "ETH": {
@@ -25,7 +25,7 @@
       "sl_dist": 52.76817643597265,
       "best_px": 1538.2,
       "entry_ts": 1797627600000,
-      "hours_held": 3,
+      "hours_held": 4,
       "risk_mult": 0.75
     },
     "AVAX": {
@@ -37,7 +37,7 @@
       "sl_dist": 0.1471855494938163,
       "best_px": 6.1024,
       "entry_ts": 1797627600000,
-      "hours_held": 3,
+      "hours_held": 4,
       "risk_mult": 0.75
     }
   },
@@ -96,16 +96,7 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {
-    "SOL": {
-      "engine": "5m_TL",
-      "side": 1,
-      "entry": 57.4240162426946,
-      "sl": 56.94289208212468,
-      "tp": 58.290039731720455,
-      "created_ts": 1797630600000
-    }
-  },
+  "pending": {},
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -154,5 +145,5 @@
   "daily_r": {
     "20805": -2.0952459277453523
   },
-  "last_update_utc": "2026-12-18 22:15 UTC"
+  "last_update_utc": "2026-12-18 22:20 UTC"
 }
