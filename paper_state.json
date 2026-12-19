@@ -1,33 +1,9 @@
 {
   "started_at": "2026-12-17 07:21 UTC",
-  "equity": 978.6548492133752,
+  "equity": 989.1621016616942,
   "peak_equity": 1000.0,
   "max_dd_pct": 3.663707392958827,
   "positions": {
-    "ETH": {
-      "engine": "1h_DON",
-      "side": 1,
-      "entry": 1529.3,
-      "sl": 1529.3325698661204,
-      "tp": null,
-      "sl_dist": 52.76817643597265,
-      "best_px": 1580.4,
-      "entry_ts": 1797627600000,
-      "hours_held": 119,
-      "risk_mult": 0.75
-    },
-    "AVAX": {
-      "engine": "1h_DON",
-      "side": 1,
-      "entry": 6.0722,
-      "sl": 6.063566746878577,
-      "tp": null,
-      "sl_dist": 0.1471855494938163,
-      "best_px": 6.1967,
-      "entry_ts": 1797627600000,
-      "hours_held": 119,
-      "risk_mult": 0.75
-    },
     "SUI": {
       "engine": "1h_DON",
       "side": 1,
@@ -37,7 +13,7 @@
       "sl_dist": 0.018264559745158546,
       "best_px": 0.61806,
       "entry_ts": 1797663600000,
-      "hours_held": 1,
+      "hours_held": 2,
       "risk_mult": 0.75
     }
   },
@@ -152,6 +128,28 @@
       "r": 1.38,
       "reason": "TP",
       "bar_ts": 1797664800000
+    },
+    {
+      "time_utc": "2026-12-19 08:10 UTC",
+      "symbol": "ETH",
+      "engine": "1h_DON",
+      "side": "LONG",
+      "entry": 1529.3,
+      "exit": 1584.4,
+      "r": 0.783,
+      "reason": "TIME",
+      "bar_ts": 1797663600000
+    },
+    {
+      "time_utc": "2026-12-19 08:10 UTC",
+      "symbol": "AVAX",
+      "engine": "1h_DON",
+      "side": "LONG",
+      "entry": 6.0722,
+      "exit": 6.1987,
+      "r": 0.645,
+      "reason": "TIME",
+      "bar_ts": 1797663600000
     }
   ],
   "last_1h_bar_ts": {
@@ -166,7 +164,7 @@
   },
   "daily_r": {
     "20805": -2.0952459277453523,
-    "20806": 2.108920199370578
+    "20806": 3.5366571981033452
   },
-  "last_update_utc": "2026-12-19 08:05 UTC"
+  "last_update_utc": "2026-12-19 08:10 UTC"
 }
