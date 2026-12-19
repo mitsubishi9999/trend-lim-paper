@@ -13,7 +13,7 @@
       "sl_dist": 0.24501213492071958,
       "best_px": 7.9998,
       "entry_ts": 1797609600000,
-      "hours_held": 94,
+      "hours_held": 95,
       "risk_mult": 0.75
     },
     "ETH": {
@@ -25,7 +25,7 @@
       "sl_dist": 52.76817643597265,
       "best_px": 1566.0,
       "entry_ts": 1797627600000,
-      "hours_held": 36,
+      "hours_held": 37,
       "risk_mult": 0.75
     },
     "AVAX": {
@@ -37,7 +37,7 @@
       "sl_dist": 0.1471855494938163,
       "best_px": 6.1667,
       "entry_ts": 1797627600000,
-      "hours_held": 36,
+      "hours_held": 37,
       "risk_mult": 0.75
     }
   },
@@ -146,5 +146,5 @@
     "20805": -2.0952459277453523,
     "20806": 0.0
   },
-  "last_update_utc": "2026-12-19 01:00 UTC"
+  "last_update_utc": "2026-12-19 01:11 UTC"
 }
