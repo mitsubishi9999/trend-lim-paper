@@ -13,7 +13,7 @@
       "sl_dist": 52.76817643597265,
       "best_px": 1574.1,
       "entry_ts": 1797627600000,
-      "hours_held": 65,
+      "hours_held": 66,
       "risk_mult": 0.75
     },
     "AVAX": {
@@ -25,7 +25,7 @@
       "sl_dist": 0.1471855494938163,
       "best_px": 6.1861,
       "entry_ts": 1797627600000,
-      "hours_held": 65,
+      "hours_held": 66,
       "risk_mult": 0.75
     }
   },
@@ -84,7 +84,16 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {},
+  "pending": {
+    "DOGE": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 0.049434749847961396,
+      "sl": 0.04902756438546717,
+      "tp": 0.050167683680451,
+      "created_ts": 1797651000000
+    }
+  },
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -145,5 +154,5 @@
     "20805": -2.0952459277453523,
     "20806": 0.7288414512929424
   },
-  "last_update_utc": "2026-12-19 03:30 UTC"
+  "last_update_utc": "2026-12-19 03:35 UTC"
 }
