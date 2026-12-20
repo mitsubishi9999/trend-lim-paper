@@ -1,22 +1,9 @@
 {
   "started_at": "2026-12-17 07:21 UTC",
-  "equity": 986.3168042857295,
+  "equity": 986.8467163246758,
   "peak_equity": 1000.0,
   "max_dd_pct": 3.663707392958827,
-  "positions": {
-    "DOGE": {
-      "engine": "1h_DON",
-      "side": 1,
-      "entry": 0.049802,
-      "sl": 0.05001826996451125,
-      "tp": null,
-      "sl_dist": 0.0011307300354887497,
-      "best_px": 0.051149,
-      "entry_ts": 1797771600000,
-      "hours_held": 1,
-      "risk_mult": 0.75
-    }
-  },
+  "positions": {},
   "pendings": {},
   "trades": [
     {
@@ -161,6 +148,17 @@
       "r": -0.384,
       "reason": "SL",
       "bar_ts": 1797691200000
+    },
+    {
+      "time_utc": "2026-12-20 14:10 UTC",
+      "symbol": "DOGE",
+      "engine": "1h_DON",
+      "side": "LONG",
+      "entry": 0.049802,
+      "exit": 0.04991,
+      "r": 0.072,
+      "reason": "TRAIL",
+      "bar_ts": 1797775800000
     }
   ],
   "last_1h_bar_ts": {
@@ -176,7 +174,7 @@
   "daily_r": {
     "20805": -2.0952459277453523,
     "20806": 3.153127559407463,
-    "20807": 0.0
+    "20807": 0.07163513611362707
   },
-  "last_update_utc": "2026-12-20 14:05 UTC"
+  "last_update_utc": "2026-12-20 14:10 UTC"
 }
