@@ -1,34 +1,9 @@
 {
   "started_at": "2026-12-17 07:21 UTC",
-  "equity": 966.9982630446011,
+  "equity": 953.53138496517,
   "peak_equity": 1000.0,
-  "max_dd_pct": 3.663707392958827,
-  "positions": {
-    "SUI": {
-      "engine": "1h_DON",
-      "side": -1,
-      "entry": 0.54547,
-      "sl": 0.5578892061040626,
-      "tp": null,
-      "sl_dist": 0.013372363292285548,
-      "best_px": 0.54433,
-      "entry_ts": 1797958800000,
-      "hours_held": 29,
-      "risk_mult": 0.75
-    },
-    "AVAX": {
-      "engine": "1h_DON",
-      "side": -1,
-      "entry": 5.556,
-      "sl": 5.650707556411331,
-      "tp": null,
-      "sl_dist": 0.11381198382758725,
-      "best_px": 5.5364,
-      "entry_ts": 1797958800000,
-      "hours_held": 29,
-      "risk_mult": 0.75
-    }
-  },
+  "max_dd_pct": 4.6468615034830005,
+  "positions": {},
   "pendings": {},
   "trades": [
     {
@@ -272,6 +247,28 @@
       "r": -0.945,
       "reason": "SL",
       "bar_ts": 1797969300000
+    },
+    {
+      "time_utc": "2026-12-22 20:30 UTC",
+      "symbol": "SUI",
+      "engine": "1h_DON",
+      "side": "SHORT",
+      "entry": 0.54547,
+      "exit": 0.56235,
+      "r": -0.947,
+      "reason": "SL",
+      "bar_ts": 1797971400000
+    },
+    {
+      "time_utc": "2026-12-22 20:30 UTC",
+      "symbol": "AVAX",
+      "engine": "1h_DON",
+      "side": "SHORT",
+      "entry": 5.556,
+      "exit": 5.6951,
+      "r": -0.917,
+      "reason": "SL",
+      "bar_ts": 1797971400000
     }
   ],
   "last_1h_bar_ts": {
@@ -289,7 +286,7 @@
     "20806": 3.153127559407463,
     "20807": 0.07163513611362707,
     "20808": -1.193663625070617,
-    "20809": -1.5052479565211536
+    "20809": -3.3686200143409106
   },
-  "last_update_utc": "2026-12-22 20:25 UTC"
+  "last_update_utc": "2026-12-22 20:30 UTC"
 }
