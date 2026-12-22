@@ -13,31 +13,31 @@
       "sl_dist": 0.21135895752733136,
       "best_px": 7.9941,
       "entry_ts": 1797969600000,
-      "hours_held": 12,
+      "hours_held": 13,
       "risk_mult": 0.75
     },
     "ETH": {
       "engine": "1h_DON",
       "side": 1,
       "entry": 1548.4,
-      "sl": 1501.2287774741071,
+      "sl": 1506.828777474107,
       "tp": null,
       "sl_dist": 47.17122252589299,
-      "best_px": 1548.4,
+      "best_px": 1554.0,
       "entry_ts": 1797973200000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     },
     "SOL": {
       "engine": "1h_DON",
       "side": 1,
       "entry": 61.132,
-      "sl": 59.203798773876564,
+      "sl": 59.42979877387656,
       "tp": null,
       "sl_dist": 1.9282012261234343,
-      "best_px": 61.132,
+      "best_px": 61.358,
       "entry_ts": 1797973200000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -325,5 +325,5 @@
     "20808": -1.193663625070617,
     "20809": -3.3686200143409106
   },
-  "last_update_utc": "2026-12-22 22:00 UTC"
+  "last_update_utc": "2026-12-22 22:05 UTC"
 }
