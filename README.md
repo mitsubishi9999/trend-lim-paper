@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-22 23:30 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-22 23:35 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,9 +10,9 @@ Feed: Hyperliquid | Last Update: 2026-12-22 23:30 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| LINK | 1h_DON | LONG | 7.7998 | 7.8944 | 7.8649 | Trail 2.5 ATR | +0.34R |
-| ETH | 1h_DON | LONG | 1548.4 | 1548.8 | 1534.1 | Trail 2.5 ATR | +0.01R |
-| SOL | 1h_DON | LONG | 61.132 | 60.704 | 60.399 | Trail 2.5 ATR | -0.17R |
+| LINK | 1h_DON | LONG | 7.7998 | 7.9122 | 7.8649 | Trail 2.5 ATR | +0.40R |
+| ETH | 1h_DON | LONG | 1548.4 | 1551.1 | 1534.1 | Trail 2.5 ATR | +0.04R |
+| SOL | 1h_DON | LONG | 61.132 | 60.732 | 60.399 | Trail 2.5 ATR | -0.16R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -24,11 +24,11 @@ Feed: Hyperliquid | Last Update: 2026-12-22 23:30 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 48225.0 | BULL | 9 > 20 | 55.4 | TREND READY |
-| ETH | 1549.8 | BULL | 9 > 20 | 49.2 | TREND READY |
-| SOL | 60.722 | BULL | 9 > 20 | 39.9 | TREND READY |
-| DOGE | 0.051009 | BULL | 9 > 20 | 44.2 | TREND READY |
-| SUI | 0.577570 | BULL | 9 > 20 | 45.0 | TREND READY |
-| AVAX | 5.8465 | BULL | 9 > 20 | 48.6 | TREND READY |
-| LINK | 7.8971 | BULL | 9 > 20 | 39.5 | TREND READY |
-| XRP | 0.780340 | BULL | 9 > 20 | 40.9 | TREND READY |
+| BTC | 48197.0 | BULL | 9 > 20 | 52.5 | TREND READY |
+| ETH | 1549.9 | BULL | 9 > 20 | 46.3 | TREND READY |
+| SOL | 60.722 | BULL | 9 > 20 | 37.7 | TREND READY |
+| DOGE | 0.051094 | BULL | 9 > 20 | 41.3 | TREND READY |
+| SUI | 0.578210 | BULL | 9 > 20 | 41.9 | TREND READY |
+| AVAX | 5.8528 | BULL | 9 > 20 | 45.5 | TREND READY |
+| LINK | 7.9052 | BULL | 9 > 20 | 37.0 | TREND READY |
+| XRP | 0.781770 | BULL | 9 > 20 | 38.3 | TREND READY |
