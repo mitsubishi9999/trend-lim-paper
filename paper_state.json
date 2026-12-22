@@ -13,7 +13,7 @@
       "sl_dist": 0.11021209241985316,
       "best_px": 5.6018,
       "entry_ts": 1797915600000,
-      "hours_held": 114,
+      "hours_held": 115,
       "risk_mult": 0.75
     },
     "XRP": {
@@ -25,7 +25,19 @@
       "sl_dist": 0.015454738628461162,
       "best_px": 0.73669,
       "entry_ts": 1797915600000,
-      "hours_held": 114,
+      "hours_held": 115,
+      "risk_mult": 0.75
+    },
+    "ETH": {
+      "engine": "5m_TL",
+      "side": -1,
+      "entry": 1471.4,
+      "sl": 1482.9839296058008,
+      "tp": 1448.175725769692,
+      "sl_dist": 11.583929605800677,
+      "best_px": 1471.4,
+      "entry_ts": 1797953700000,
+      "bars_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -84,16 +96,7 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {
-    "ETH": {
-      "engine": "5m_TL",
-      "side": -1,
-      "entry": 1470.552428235762,
-      "sl": 1482.9839296058008,
-      "tp": 1448.175725769692,
-      "created_ts": 1797952500000
-    }
-  },
+  "pending": {},
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -267,5 +270,5 @@
     "20808": -1.193663625070617,
     "20809": -0.6182702727672686
   },
-  "last_update_utc": "2026-12-22 15:30 UTC"
+  "last_update_utc": "2026-12-22 15:35 UTC"
 }
