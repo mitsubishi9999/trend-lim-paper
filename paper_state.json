@@ -13,31 +13,31 @@
       "sl_dist": 11.583929605800677,
       "best_px": 1471.4,
       "entry_ts": 1797953700000,
-      "bars_held": 30,
+      "bars_held": 31,
       "risk_mult": 0.75
     },
     "SUI": {
       "engine": "1h_DON",
       "side": -1,
       "entry": 0.54547,
-      "sl": 0.5588423632922855,
+      "sl": 0.5582123632922855,
       "tp": null,
       "sl_dist": 0.013372363292285548,
-      "best_px": 0.54547,
+      "best_px": 0.54484,
       "entry_ts": 1797958800000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     },
     "AVAX": {
       "engine": "1h_DON",
       "side": -1,
       "entry": 5.556,
-      "sl": 5.6698119838275876,
+      "sl": 5.654511983827588,
       "tp": null,
       "sl_dist": 0.11381198382758725,
-      "best_px": 5.556,
+      "best_px": 5.5407,
       "entry_ts": 1797958800000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -292,5 +292,5 @@
     "20808": -1.193663625070617,
     "20809": -0.5599728752122431
   },
-  "last_update_utc": "2026-12-22 18:00 UTC"
+  "last_update_utc": "2026-12-22 18:05 UTC"
 }
