@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-23 09:05 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-23 09:10 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -22,11 +22,11 @@ Feed: Hyperliquid | Last Update: 2026-12-23 09:05 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 47339.0 | BULL | 9 > 20 | 13.7 | Wait ADX>25 |
-| ETH | 1522.4 | BULL | 9 < 20 | 15.6 | Wait ADX>25 |
-| SOL | 59.126 | BULL | 9 > 20 | 31.2 | TREND READY |
-| DOGE | 0.049750 | BULL | 9 > 20 | 25.7 | TREND READY |
-| SUI | 0.566830 | BULL | 9 > 20 | 17.9 | Wait ADX>25 |
+| BTC | 47389.0 | BULL | 9 > 20 | 14.0 | Wait ADX>25 |
+| ETH | 1523.3 | BULL | 9 < 20 | 14.6 | Wait ADX>25 |
+| SOL | 59.169 | BULL | 9 > 20 | 30.6 | TREND READY |
+| DOGE | 0.049828 | BULL | 9 > 20 | 27.2 | TREND READY |
+| SUI | 0.568060 | BULL | 9 > 20 | 19.9 | Wait ADX>25 |
 | AVAX | 5.7138 | BULL | 9 > 20 | 16.6 | Wait ADX>25 |
 | LINK | 7.7369 | BULL | 9 > 20 | 19.8 | Wait ADX>25 |
-| XRP | 0.770900 | BULL | 9 > 20 | 22.8 | Wait ADX>25 |
+| XRP | 0.772480 | BULL | 9 > 20 | 22.0 | Wait ADX>25 |
