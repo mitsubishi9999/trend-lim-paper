@@ -3,7 +3,20 @@
   "equity": 954.3000243725751,
   "peak_equity": 1000.0,
   "max_dd_pct": 4.86419361579625,
-  "positions": {},
+  "positions": {
+    "SOL": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 59.043,
+      "sl": 58.6498942147301,
+      "tp": 59.815396734427,
+      "sl_dist": 0.3931057852699027,
+      "best_px": 59.043,
+      "entry_ts": 1798065600000,
+      "bars_held": 1,
+      "risk_mult": 0.75
+    }
+  },
   "pendings": {},
   "trades": [
     {
@@ -59,16 +72,7 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {
-    "SOL": {
-      "engine": "5m_TL",
-      "side": 1,
-      "entry": 59.06614511462185,
-      "sl": 58.6498942147301,
-      "tp": 59.815396734427,
-      "created_ts": 1798064100000
-    }
-  },
+  "pending": {},
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -353,5 +357,5 @@
     "20809": -3.6599537156109645,
     "20810": 0.39984140009171576
   },
-  "last_update_utc": "2026-12-23 22:35 UTC"
+  "last_update_utc": "2026-12-23 22:40 UTC"
 }
