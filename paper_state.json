@@ -59,7 +59,24 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {},
+  "pending": {
+    "BTC": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 47211.42314534335,
+      "sl": 46761.75175824459,
+      "tp": 48020.831642121135,
+      "created_ts": 1797995100000
+    },
+    "ETH": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 1520.4978894395872,
+      "sl": 1506.035177474446,
+      "tp": 1546.5307709768413,
+      "created_ts": 1797995100000
+    }
+  },
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -322,5 +339,5 @@
     "20809": -3.6599537156109645,
     "20810": -0.012170052368175172
   },
-  "last_update_utc": "2026-12-23 03:05 UTC"
+  "last_update_utc": "2026-12-23 03:10 UTC"
 }
