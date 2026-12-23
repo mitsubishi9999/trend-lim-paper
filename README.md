@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-23 06:10 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-23 06:15 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-23 06:10 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 5m_TL | LONG | 47160.0 | 47099.0 | 46761.8 | 48020.8 | -0.11R |
-| ETH | 5m_TL | LONG | 1520.1 | 1520.6 | 1506.0 | 1546.5 | +0.03R |
+| BTC | 5m_TL | LONG | 47160.0 | 47137.0 | 46761.8 | 48020.8 | -0.04R |
+| ETH | 5m_TL | LONG | 1520.1 | 1521.0 | 1506.0 | 1546.5 | +0.05R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-23 06:10 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 47127.0 | BULL | 9 < 20 | 10.8 | Wait ADX>25 |
-| ETH | 1520.9 | BULL | 9 > 20 | 10.0 | Wait ADX>25 |
-| SOL | 58.385 | BEAR | 9 < 20 | 14.0 | Wait ADX>25 |
-| DOGE | 0.049321 | BULL | 9 < 20 | 13.2 | Wait ADX>25 |
-| SUI | 0.560350 | BEAR | 9 > 20 | 12.1 | Wait ADX>25 |
+| BTC | 47152.0 | BULL | 9 < 20 | 10.3 | Wait ADX>25 |
+| ETH | 1521.7 | BULL | 9 > 20 | 9.6 | Wait ADX>25 |
+| SOL | 58.432 | BEAR | 9 < 20 | 13.1 | Wait ADX>25 |
+| DOGE | 0.049382 | BULL | 9 < 20 | 12.3 | Wait ADX>25 |
+| SUI | 0.560910 | BEAR | 9 > 20 | 11.4 | Wait ADX>25 |
 | AVAX | 5.6895 | BEAR | 9 < 20 | 16.7 | Wait ADX>25 |
-| LINK | 7.6564 | BEAR | 9 < 20 | 12.6 | Wait ADX>25 |
-| XRP | 0.765360 | BULL | 9 > 20 | 13.9 | Wait ADX>25 |
+| LINK | 7.6579 | BEAR | 9 < 20 | 13.1 | Wait ADX>25 |
+| XRP | 0.765990 | BULL | 9 > 20 | 14.3 | Wait ADX>25 |
