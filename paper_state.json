@@ -3,7 +3,32 @@
   "equity": 951.3580638420375,
   "peak_equity": 1000.0,
   "max_dd_pct": 4.86419361579625,
-  "positions": {},
+  "positions": {
+    "BTC": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 47160.0,
+      "sl": 46761.75175824459,
+      "tp": 48020.831642121135,
+      "sl_dist": 398.2482417554129,
+      "best_px": 47160.0,
+      "entry_ts": 1797996000000,
+      "bars_held": 1,
+      "risk_mult": 0.75
+    },
+    "ETH": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 1520.1,
+      "sl": 1506.035177474446,
+      "tp": 1546.5307709768413,
+      "sl_dist": 14.064822525553836,
+      "best_px": 1520.1,
+      "entry_ts": 1797996000000,
+      "bars_held": 1,
+      "risk_mult": 0.75
+    }
+  },
   "pendings": {},
   "trades": [
     {
@@ -59,24 +84,7 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {
-    "BTC": {
-      "engine": "5m_TL",
-      "side": 1,
-      "entry": 47211.42314534335,
-      "sl": 46761.75175824459,
-      "tp": 48020.831642121135,
-      "created_ts": 1797995100000
-    },
-    "ETH": {
-      "engine": "5m_TL",
-      "side": 1,
-      "entry": 1520.4978894395872,
-      "sl": 1506.035177474446,
-      "tp": 1546.5307709768413,
-      "created_ts": 1797995100000
-    }
-  },
+  "pending": {},
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -339,5 +347,5 @@
     "20809": -3.6599537156109645,
     "20810": -0.012170052368175172
   },
-  "last_update_utc": "2026-12-23 03:15 UTC"
+  "last_update_utc": "2026-12-23 03:20 UTC"
 }
