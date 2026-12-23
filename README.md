@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-23 06:45 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-23 06:50 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-23 06:45 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 5m_TL | LONG | 47160.0 | 47131.0 | 46761.8 | 48020.8 | -0.05R |
-| ETH | 5m_TL | LONG | 1520.1 | 1519.4 | 1506.0 | 1546.5 | -0.04R |
+| BTC | 5m_TL | LONG | 47160.0 | 47194.0 | 46761.8 | 48020.8 | +0.06R |
+| ETH | 5m_TL | LONG | 1520.1 | 1521.1 | 1506.0 | 1546.5 | +0.05R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-23 06:45 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 47153.0 | BULL | 9 > 20 | 11.2 | Wait ADX>25 |
-| ETH | 1520.2 | BULL | 9 > 20 | 11.5 | Wait ADX>25 |
-| SOL | 58.466 | BEAR | 9 > 20 | 11.8 | Wait ADX>25 |
-| DOGE | 0.049244 | BEAR | 9 < 20 | 11.8 | Wait ADX>25 |
-| SUI | 0.560240 | BEAR | 9 > 20 | 10.4 | Wait ADX>25 |
-| AVAX | 5.6945 | BEAR | 9 > 20 | 20.7 | Wait ADX>25 |
-| LINK | 7.6589 | BEAR | 9 < 20 | 10.3 | Wait ADX>25 |
-| XRP | 0.766240 | BULL | 9 > 20 | 16.0 | Wait ADX>25 |
+| BTC | 47160.0 | BULL | 9 > 20 | 10.7 | Wait ADX>25 |
+| ETH | 1520.2 | BULL | 9 < 20 | 11.3 | Wait ADX>25 |
+| SOL | 58.559 | BEAR | 9 > 20 | 11.4 | Wait ADX>25 |
+| DOGE | 0.049298 | BULL | 9 < 20 | 12.1 | Wait ADX>25 |
+| SUI | 0.560780 | BEAR | 9 > 20 | 10.1 | Wait ADX>25 |
+| AVAX | 5.6964 | BEAR | 9 > 20 | 21.0 | Wait ADX>25 |
+| LINK | 7.6717 | BEAR | 9 < 20 | 10.2 | Wait ADX>25 |
+| XRP | 0.766090 | BULL | 9 > 20 | 15.8 | Wait ADX>25 |
