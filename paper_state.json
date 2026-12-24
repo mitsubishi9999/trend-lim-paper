@@ -8,36 +8,36 @@
       "engine": "1h_DON",
       "side": 1,
       "entry": 1566.5,
-      "sl": 1531.7067333921755,
+      "sl": 1537.4067333921755,
       "tp": null,
       "sl_dist": 34.79326660782462,
-      "best_px": 1566.5,
+      "best_px": 1572.2,
       "entry_ts": 1798099200000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     },
     "DOGE": {
       "engine": "1h_DON",
       "side": 1,
       "entry": 0.05047,
-      "sl": 0.049371238902413496,
+      "sl": 0.049542238902413493,
       "tp": null,
       "sl_dist": 0.0010987610975865057,
-      "best_px": 0.05047,
+      "best_px": 0.050641,
       "entry_ts": 1798099200000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     },
     "XRP": {
       "engine": "1h_DON",
       "side": 1,
       "entry": 0.79101,
-      "sl": 0.7758603090004375,
+      "sl": 0.7786503090004374,
       "tp": null,
       "sl_dist": 0.015149690999562584,
-      "best_px": 0.79101,
+      "best_px": 0.7938,
       "entry_ts": 1798099200000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -393,5 +393,5 @@
     "20810": 0.39984140009171576,
     "20811": -0.2880903925701343
   },
-  "last_update_utc": "2026-12-24 09:00 UTC"
+  "last_update_utc": "2026-12-24 09:05 UTC"
 }
