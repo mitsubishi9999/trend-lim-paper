@@ -3,7 +3,20 @@
   "equity": 956.7476571568848,
   "peak_equity": 1000.0,
   "max_dd_pct": 4.86419361579625,
-  "positions": {},
+  "positions": {
+    "XRP": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 0.79663,
+      "sl": 0.7922639865646631,
+      "tp": 0.8079448156877768,
+      "sl_dist": 0.004366013435336824,
+      "best_px": 0.79663,
+      "entry_ts": 1798148400000,
+      "bars_held": 1,
+      "risk_mult": 0.75
+    }
+  },
   "pendings": {},
   "trades": [
     {
@@ -59,16 +72,7 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {
-    "XRP": {
-      "engine": "5m_TL",
-      "side": 1,
-      "entry": 0.7978642826800608,
-      "sl": 0.7922639865646631,
-      "tp": 0.8079448156877768,
-      "created_ts": 1798147800000
-    }
-  },
+  "pending": {},
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -398,5 +402,5 @@
     "20810": 0.39984140009171576,
     "20811": 0.34384136888720496
   },
-  "last_update_utc": "2026-12-24 21:35 UTC"
+  "last_update_utc": "2026-12-24 21:40 UTC"
 }
