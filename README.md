@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-26 04:55 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-26 05:00 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -22,11 +22,11 @@ Feed: Hyperliquid | Last Update: 2026-12-26 04:55 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 48945.0 | BEAR | 9 < 20 | 54.7 | TREND READY |
-| ETH | 1556.7 | BEAR | 9 < 20 | 52.3 | TREND READY |
-| SOL | 59.728 | BEAR | 9 < 20 | 56.2 | TREND READY |
-| DOGE | 0.049127 | BEAR | 9 < 20 | 47.4 | TREND READY |
-| SUI | 0.575370 | BEAR | 9 < 20 | 36.8 | TREND READY |
-| AVAX | 5.7571 | BEAR | 9 < 20 | 52.4 | TREND READY |
-| LINK | 7.7971 | BEAR | 9 < 20 | 39.9 | TREND READY |
-| XRP | 0.801090 | BEAR | 9 < 20 | 50.7 | TREND READY |
+| BTC | 49070.0 | BEAR | 9 < 20 | 53.1 | TREND READY |
+| ETH | 1560.8 | BEAR | 9 < 20 | 51.0 | TREND READY |
+| SOL | 59.865 | BEAR | 9 < 20 | 54.8 | TREND READY |
+| DOGE | 0.049262 | BEAR | 9 < 20 | 46.5 | TREND READY |
+| SUI | 0.576900 | BEAR | 9 < 20 | 35.8 | TREND READY |
+| AVAX | 5.7669 | BEAR | 9 < 20 | 51.7 | TREND READY |
+| LINK | 7.8101 | BEAR | 9 < 20 | 39.6 | TREND READY |
+| XRP | 0.802480 | BEAR | 9 < 20 | 49.4 | TREND READY |
