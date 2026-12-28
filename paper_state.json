@@ -13,7 +13,7 @@
       "sl_dist": 0.0011141373901885382,
       "best_px": 0.047275,
       "entry_ts": 1798423200000,
-      "hours_held": 53,
+      "hours_held": 54,
       "risk_mult": 0.75
     },
     "SUI": {
@@ -25,7 +25,7 @@
       "sl_dist": 0.014185778092497447,
       "best_px": 0.5515,
       "entry_ts": 1798423200000,
-      "hours_held": 53,
+      "hours_held": 54,
       "risk_mult": 0.75
     },
     "AVAX": {
@@ -37,7 +37,7 @@
       "sl_dist": 0.1229516775229497,
       "best_px": 5.5854,
       "entry_ts": 1798423200000,
-      "hours_held": 53,
+      "hours_held": 54,
       "risk_mult": 0.75
     }
   },
@@ -485,5 +485,5 @@
     "20814": 0.0,
     "20815": 0.0
   },
-  "last_update_utc": "2026-12-28 07:25 UTC"
+  "last_update_utc": "2026-12-28 07:30 UTC"
 }
