@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-29 17:45 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-29 17:50 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-29 17:45 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| DOGE | 1h_DON | SHORT | 0.046180 | 0.046054 | 0.046878 | Trail 2.5 ATR | +0.09R |
-| XRP | 1h_DON | SHORT | 0.753300 | 0.748110 | 0.760529 | Trail 2.5 ATR | +0.27R |
+| DOGE | 1h_DON | SHORT | 0.046180 | 0.046116 | 0.046878 | Trail 2.5 ATR | +0.05R |
+| XRP | 1h_DON | SHORT | 0.753300 | 0.747400 | 0.760529 | Trail 2.5 ATR | +0.31R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-29 17:45 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 48065.0 | BEAR | 9 < 20 | 10.6 | Wait ADX>25 |
-| ETH | 1536.8 | BEAR | 9 < 20 | 11.9 | Wait ADX>25 |
-| SOL | 59.275 | BEAR | 9 < 20 | 11.0 | Wait ADX>25 |
-| DOGE | 0.046095 | BEAR | 9 > 20 | 16.8 | Wait ADX>25 |
+| BTC | 48053.0 | BEAR | 9 < 20 | 11.2 | Wait ADX>25 |
+| ETH | 1535.5 | BEAR | 9 < 20 | 12.8 | Wait ADX>25 |
+| SOL | 59.178 | BEAR | 9 < 20 | 12.4 | Wait ADX>25 |
+| DOGE | 0.046106 | BEAR | 9 > 20 | 15.8 | Wait ADX>25 |
 | SUI | 0.551650 | BEAR | 9 > 20 | 12.4 | Wait ADX>25 |
-| AVAX | 5.5420 | BEAR | 9 > 20 | 12.2 | Wait ADX>25 |
+| AVAX | 5.5356 | BEAR | 9 < 20 | 12.3 | Wait ADX>25 |
 | LINK | 7.4807 | BEAR | 9 > 20 | 11.7 | Wait ADX>25 |
-| XRP | 0.748670 | BEAR | 9 < 20 | 10.2 | Wait ADX>25 |
+| XRP | 0.747060 | BEAR | 9 < 20 | 10.9 | Wait ADX>25 |
