@@ -13,7 +13,19 @@
       "sl_dist": 1.2611537850834666,
       "best_px": 60.44,
       "entry_ts": 1798498800000,
-      "hours_held": 103,
+      "hours_held": 104,
+      "risk_mult": 0.75
+    },
+    "LINK": {
+      "engine": "5m_TL",
+      "side": 1,
+      "entry": 7.6254,
+      "sl": 7.574244514239038,
+      "tp": 7.7212731541899515,
+      "sl_dist": 0.05115548576096174,
+      "best_px": 7.6254,
+      "entry_ts": 1798535400000,
+      "bars_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -72,16 +84,7 @@
     "[12-17 07:21] TREND_LIM 5m GitHub Actions Paper Bot initialized (8/8 symbols)."
   ],
   "started_utc": "2026-12-18 05:00 UTC",
-  "pending": {
-    "LINK": {
-      "engine": "5m_TL",
-      "side": 1,
-      "entry": 7.626754742792936,
-      "sl": 7.574244514239038,
-      "tp": 7.7212731541899515,
-      "created_ts": 1798533900000
-    }
-  },
+  "pending": {},
   "closed_trades": [
     {
       "time_utc": "2026-12-18 14:45 UTC",
@@ -515,5 +518,5 @@
     "20815": 1.1350509010109837,
     "20816": -0.4876337594758431
   },
-  "last_update_utc": "2026-12-29 09:05 UTC"
+  "last_update_utc": "2026-12-29 09:10 UTC"
 }
