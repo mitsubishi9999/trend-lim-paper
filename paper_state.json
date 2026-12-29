@@ -8,24 +8,24 @@
       "engine": "1h_DON",
       "side": 1,
       "entry": 1576.4,
-      "sl": 1544.2549737474103,
+      "sl": 1547.4549737474101,
       "tp": null,
       "sl_dist": 32.145026252589865,
-      "best_px": 1576.4,
+      "best_px": 1579.6,
       "entry_ts": 1798498800000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     },
     "SOL": {
       "engine": "1h_DON",
       "side": 1,
       "entry": 60.121,
-      "sl": 58.85984621491654,
+      "sl": 58.94384621491653,
       "tp": null,
       "sl_dist": 1.2611537850834666,
-      "best_px": 60.121,
+      "best_px": 60.205,
       "entry_ts": 1798498800000,
-      "hours_held": 0,
+      "hours_held": 1,
       "risk_mult": 0.75
     }
   },
@@ -507,5 +507,5 @@
     "20815": 1.1350509010109837,
     "20816": 0.0
   },
-  "last_update_utc": "2026-12-29 00:00 UTC"
+  "last_update_utc": "2026-12-29 00:05 UTC"
 }
