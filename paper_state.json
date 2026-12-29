@@ -13,7 +13,7 @@
       "sl_dist": 32.145026252589865,
       "best_px": 1579.6,
       "entry_ts": 1798498800000,
-      "hours_held": 4,
+      "hours_held": 5,
       "risk_mult": 0.75
     },
     "SOL": {
@@ -25,7 +25,7 @@
       "sl_dist": 1.2611537850834666,
       "best_px": 60.205,
       "entry_ts": 1798498800000,
-      "hours_held": 4,
+      "hours_held": 5,
       "risk_mult": 0.75
     }
   },
@@ -507,5 +507,5 @@
     "20815": 1.1350509010109837,
     "20816": 0.0
   },
-  "last_update_utc": "2026-12-29 00:25 UTC"
+  "last_update_utc": "2026-12-29 00:31 UTC"
 }
