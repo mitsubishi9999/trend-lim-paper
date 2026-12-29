@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-29 05:20 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-29 05:25 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-29 05:20 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ETH | 1h_DON | LONG | 1576.4 | 1580.7 | 1555.3 | Trail 2.5 ATR | +0.10R |
-| SOL | 1h_DON | LONG | 60.121 | 60.181 | 59.231 | Trail 2.5 ATR | +0.04R |
+| ETH | 1h_DON | LONG | 1576.4 | 1581.9 | 1555.3 | Trail 2.5 ATR | +0.13R |
+| SOL | 1h_DON | LONG | 60.121 | 60.245 | 59.231 | Trail 2.5 ATR | +0.07R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-29 05:20 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 49133.0 | BULL | 9 > 20 | 24.4 | Wait ADX>25 |
-| ETH | 1581.1 | BULL | 9 > 20 | 23.6 | Wait ADX>25 |
-| SOL | 60.176 | BULL | 9 > 20 | 24.5 | Wait ADX>25 |
-| DOGE | 0.047685 | BULL | 9 > 20 | 25.2 | TREND READY |
-| SUI | 0.562960 | BULL | 9 > 20 | 40.7 | TREND READY |
+| BTC | 49150.0 | BULL | 9 > 20 | 22.8 | Wait ADX>25 |
+| ETH | 1581.7 | BULL | 9 > 20 | 22.4 | Wait ADX>25 |
+| SOL | 60.234 | BULL | 9 > 20 | 23.6 | Wait ADX>25 |
+| DOGE | 0.047701 | BULL | 9 > 20 | 24.5 | Wait ADX>25 |
+| SUI | 0.563140 | BULL | 9 > 20 | 39.3 | TREND READY |
 | AVAX | 5.6518 | BULL | 9 > 20 | 25.5 | TREND READY |
-| LINK | 7.7251 | BULL | 9 > 20 | 42.1 | TREND READY |
+| LINK | 7.7431 | BULL | 9 > 20 | 41.2 | TREND READY |
 | XRP | 0.769290 | BULL | 9 < 20 | 23.2 | Wait ADX>25 |
