@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-29 01:40 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-29 01:45 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-29 01:40 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ETH | 1h_DON | LONG | 1576.4 | 1573.6 | 1547.9 | Trail 2.5 ATR | -0.07R |
-| SOL | 1h_DON | LONG | 60.121 | 59.931 | 58.949 | Trail 2.5 ATR | -0.11R |
+| ETH | 1h_DON | LONG | 1576.4 | 1575.7 | 1547.9 | Trail 2.5 ATR | -0.02R |
+| SOL | 1h_DON | LONG | 60.121 | 59.999 | 58.949 | Trail 2.5 ATR | -0.07R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-29 01:40 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 49029.0 | BULL | 9 > 20 | 27.3 | TREND READY |
-| ETH | 1574.2 | BULL | 9 > 20 | 30.6 | TREND READY |
-| SOL | 59.953 | BULL | 9 > 20 | 27.1 | TREND READY |
+| BTC | 49040.0 | BULL | 9 > 20 | 26.9 | TREND READY |
+| ETH | 1574.9 | BULL | 9 > 20 | 30.0 | TREND READY |
+| SOL | 59.940 | BULL | 9 > 20 | 26.5 | TREND READY |
 | DOGE | 0.047376 | BULL | 9 > 20 | 28.6 | TREND READY |
-| SUI | 0.556330 | BULL | 9 > 20 | 27.8 | TREND READY |
-| AVAX | 5.6242 | BULL | 9 > 20 | 28.6 | TREND READY |
-| LINK | 7.5663 | BULL | 9 > 20 | 27.1 | TREND READY |
-| XRP | 0.770330 | BULL | 9 > 20 | 22.9 | Wait ADX>25 |
+| SUI | 0.556130 | BULL | 9 > 20 | 27.3 | TREND READY |
+| AVAX | 5.6212 | BULL | 9 > 20 | 27.7 | TREND READY |
+| LINK | 7.5706 | BULL | 9 > 20 | 26.8 | TREND READY |
+| XRP | 0.770550 | BULL | 9 > 20 | 22.3 | Wait ADX>25 |
