@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-29 03:55 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-29 04:00 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-29 03:55 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ETH | 1h_DON | LONG | 1576.4 | 1583.1 | 1551.8 | Trail 2.5 ATR | +0.16R |
-| SOL | 1h_DON | LONG | 60.121 | 60.249 | 59.013 | Trail 2.5 ATR | +0.08R |
+| ETH | 1h_DON | LONG | 1576.4 | 1581.0 | 1553.8 | Trail 2.5 ATR | +0.11R |
+| SOL | 1h_DON | LONG | 60.121 | 60.204 | 59.171 | Trail 2.5 ATR | +0.05R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-29 03:55 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 49130.0 | BULL | 9 > 20 | 20.3 | Wait ADX>25 |
-| ETH | 1582.7 | BULL | 9 > 20 | 31.5 | TREND READY |
-| SOL | 60.207 | BULL | 9 > 20 | 29.0 | TREND READY |
-| DOGE | 0.047688 | BULL | 9 > 20 | 30.5 | TREND READY |
-| SUI | 0.563120 | BULL | 9 > 20 | 39.9 | TREND READY |
-| AVAX | 5.6693 | BULL | 9 > 20 | 37.0 | TREND READY |
-| LINK | 7.7111 | BULL | 9 > 20 | 41.0 | TREND READY |
-| XRP | 0.771450 | BULL | 9 > 20 | 17.3 | Wait ADX>25 |
+| BTC | 49135.0 | BULL | 9 > 20 | 21.4 | Wait ADX>25 |
+| ETH | 1582.6 | BULL | 9 > 20 | 32.4 | TREND READY |
+| SOL | 60.256 | BULL | 9 > 20 | 30.3 | TREND READY |
+| DOGE | 0.047702 | BULL | 9 > 20 | 31.5 | TREND READY |
+| SUI | 0.563320 | BULL | 9 > 20 | 43.5 | TREND READY |
+| AVAX | 5.6642 | BULL | 9 > 20 | 37.7 | TREND READY |
+| LINK | 7.7274 | BULL | 9 > 20 | 43.1 | TREND READY |
+| XRP | 0.771760 | BULL | 9 > 20 | 20.0 | Wait ADX>25 |
