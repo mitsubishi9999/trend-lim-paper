@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-29 09:40 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-29 09:45 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-29 09:40 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| SOL | 1h_DON | LONG | 60.121 | 59.751 | 59.294 | Trail 2.5 ATR | -0.22R |
-| LINK | 5m_TL | LONG | 7.6254 | 7.5968 | 7.5742 | 7.7213 | -0.42R |
+| SOL | 1h_DON | LONG | 60.121 | 59.787 | 59.294 | Trail 2.5 ATR | -0.20R |
+| LINK | 5m_TL | LONG | 7.6254 | 7.5891 | 7.5742 | 7.7213 | -0.53R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-29 09:40 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 48651.0 | BEAR | 9 > 20 | 22.7 | Wait ADX>25 |
-| ETH | 1557.5 | BEAR | 9 < 20 | 30.8 | TREND READY |
-| SOL | 59.748 | BEAR | 9 > 20 | 20.8 | Wait ADX>25 |
-| DOGE | 0.046872 | BEAR | 9 < 20 | 37.5 | TREND READY |
+| BTC | 48634.0 | BEAR | 9 < 20 | 22.5 | Wait ADX>25 |
+| ETH | 1557.1 | BEAR | 9 < 20 | 30.8 | TREND READY |
+| SOL | 59.754 | BEAR | 9 < 20 | 21.3 | Wait ADX>25 |
+| DOGE | 0.046871 | BEAR | 9 < 20 | 37.7 | TREND READY |
 | SUI | 0.557610 | BULL | 9 < 20 | 18.0 | Wait ADX>25 |
-| AVAX | 5.5994 | BEAR | 9 > 20 | 29.6 | TREND READY |
-| LINK | 7.6220 | BULL | 9 < 20 | 26.2 | TREND READY |
-| XRP | 0.760380 | BEAR | 9 < 20 | 31.1 | TREND READY |
+| AVAX | 5.6004 | BEAR | 9 < 20 | 29.2 | TREND READY |
+| LINK | 7.5914 | BEAR | 9 < 20 | 27.6 | TREND READY |
+| XRP | 0.759720 | BEAR | 9 < 20 | 31.4 | TREND READY |
