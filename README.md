@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-30 20:50 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-30 20:55 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-30 20:50 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| XRP | 1h_DON | SHORT | 0.742760 | 0.741220 | 0.752586 | Trail 2.5 ATR | +0.09R |
-| SUI | 1h_DON | SHORT | 0.538970 | 0.534580 | 0.547300 | Trail 2.5 ATR | +0.22R |
+| XRP | 1h_DON | SHORT | 0.742760 | 0.741430 | 0.752586 | Trail 2.5 ATR | +0.08R |
+| SUI | 1h_DON | SHORT | 0.538970 | 0.534710 | 0.547300 | Trail 2.5 ATR | +0.21R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-30 20:50 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 48301.0 | BEAR | 9 < 20 | 18.9 | Wait ADX>25 |
-| ETH | 1559.2 | BEAR | 9 > 20 | 16.4 | Wait ADX>25 |
-| SOL | 58.735 | BEAR | 9 > 20 | 21.7 | Wait ADX>25 |
-| DOGE | 0.045722 | BEAR | 9 < 20 | 25.2 | TREND READY |
-| SUI | 0.535030 | BEAR | 9 < 20 | 41.4 | TREND READY |
-| AVAX | 5.4956 | BEAR | 9 < 20 | 19.5 | Wait ADX>25 |
-| LINK | 7.3940 | BEAR | 9 > 20 | 16.7 | Wait ADX>25 |
-| XRP | 0.742030 | BEAR | 9 < 20 | 11.7 | Wait ADX>25 |
+| BTC | 48280.0 | BEAR | 9 < 20 | 19.3 | Wait ADX>25 |
+| ETH | 1558.4 | BEAR | 9 > 20 | 16.0 | Wait ADX>25 |
+| SOL | 58.721 | BEAR | 9 < 20 | 21.8 | Wait ADX>25 |
+| DOGE | 0.045588 | BEAR | 9 < 20 | 25.7 | TREND READY |
+| SUI | 0.534090 | BEAR | 9 < 20 | 42.0 | TREND READY |
+| AVAX | 5.4846 | BEAR | 9 < 20 | 19.4 | Wait ADX>25 |
+| LINK | 7.3748 | BEAR | 9 > 20 | 15.6 | Wait ADX>25 |
+| XRP | 0.741030 | BEAR | 9 < 20 | 11.7 | Wait ADX>25 |
