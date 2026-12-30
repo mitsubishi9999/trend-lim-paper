@@ -1,16 +1,16 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-30 03:55 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-30 04:00 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| $967.40 | -3.26% | -1.47R | +0.73R | -2.20R | 41 | 43.9% | 4.86% | 1 / 0 (Max 4) |
+| $969.41 | -3.06% | -1.20R | +0.73R | -1.93R | 42 | 45.2% | 4.86% | 0 / 0 (Max 4) |
 
 ## Open Positions
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| AVAX | 1h_DON | SHORT | 5.5206 | 5.4747 | 5.5780 | Trail 2.5 ATR | +0.33R |
+| — | — | — | — | — | — | — | — |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -22,11 +22,11 @@ Feed: Hyperliquid | Last Update: 2026-12-30 03:55 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 47901.0 | BEAR | 9 < 20 | 15.1 | Wait ADX>25 |
-| ETH | 1538.0 | BEAR | 9 < 20 | 13.2 | Wait ADX>25 |
-| SOL | 59.054 | BEAR | 9 < 20 | 17.4 | Wait ADX>25 |
-| DOGE | 0.045758 | BEAR | 9 < 20 | 16.3 | Wait ADX>25 |
-| SUI | 0.548260 | BEAR | 9 < 20 | 10.9 | Wait ADX>25 |
-| AVAX | 5.4730 | BEAR | 9 < 20 | 13.6 | Wait ADX>25 |
-| LINK | 7.3690 | BEAR | 9 < 20 | 18.4 | Wait ADX>25 |
-| XRP | 0.747600 | BEAR | 9 < 20 | 11.6 | Wait ADX>25 |
+| BTC | 47886.0 | BEAR | 9 < 20 | 16.7 | Wait ADX>25 |
+| ETH | 1538.7 | BEAR | 9 < 20 | 14.0 | Wait ADX>25 |
+| SOL | 59.065 | BEAR | 9 < 20 | 19.3 | Wait ADX>25 |
+| DOGE | 0.045780 | BEAR | 9 < 20 | 18.4 | Wait ADX>25 |
+| SUI | 0.546390 | BEAR | 9 < 20 | 13.1 | Wait ADX>25 |
+| AVAX | 5.4853 | BEAR | 9 < 20 | 14.8 | Wait ADX>25 |
+| LINK | 7.3598 | BEAR | 9 < 20 | 22.2 | Wait ADX>25 |
+| XRP | 0.748030 | BEAR | 9 < 20 | 13.1 | Wait ADX>25 |
