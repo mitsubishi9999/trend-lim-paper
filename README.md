@@ -1,6 +1,6 @@
 # DUAL ENGINE (5m TREND_LIM + 1h DONCHIAN) — Live Paper Trading Dashboard
 
-Feed: Hyperliquid | Last Update: 2026-12-31 17:35 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
+Feed: Hyperliquid | Last Update: 2026-12-31 17:40 UTC | Started: 2026-12-18 05:00 UTC | Risk/Trade: 0.56%
 
 | Equity | Return | Total R | 5m TL R | 1h DON R | Trades | Win% | MaxDD | Open / Pending |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -10,8 +10,8 @@ Feed: Hyperliquid | Last Update: 2026-12-31 17:35 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Engine | Side | Entry | Live | SL | TP | Unrealized |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| AVAX | 1h_DON | SHORT | 5.4680 | 5.4645 | 5.6060 | Trail 2.5 ATR | +0.02R |
-| XRP | 1h_DON | SHORT | 0.734430 | 0.733940 | 0.750321 | Trail 2.5 ATR | +0.02R |
+| AVAX | 1h_DON | SHORT | 5.4680 | 5.4732 | 5.6060 | Trail 2.5 ATR | -0.02R |
+| XRP | 1h_DON | SHORT | 0.734430 | 0.734950 | 0.750321 | Trail 2.5 ATR | -0.02R |
 
 ## Pending Limit Orders (5m EMA20 Pullback)
 
@@ -23,11 +23,11 @@ Feed: Hyperliquid | Last Update: 2026-12-31 17:35 UTC | Started: 2026-12-18 05:0
 
 | Symbol | Price | Bias (EMA200) | EMA9 vs EMA20 | ADX(14) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BTC | 49172.0 | BEAR | 9 < 20 | 58.1 | TREND READY |
-| ETH | 1581.5 | BEAR | 9 < 20 | 62.0 | TREND READY |
-| SOL | 59.333 | BEAR | 9 < 20 | 61.3 | TREND READY |
+| BTC | 49249.0 | BEAR | 9 < 20 | 57.2 | TREND READY |
+| ETH | 1583.9 | BEAR | 9 < 20 | 61.7 | TREND READY |
+| SOL | 59.452 | BEAR | 9 < 20 | 59.8 | TREND READY |
 | DOGE | 0.045871 | BEAR | 9 < 20 | 61.6 | TREND READY |
-| SUI | 0.541920 | BEAR | 9 < 20 | 53.9 | TREND READY |
-| AVAX | 5.4540 | BEAR | 9 < 20 | 63.7 | TREND READY |
+| SUI | 0.540220 | BEAR | 9 < 20 | 51.5 | TREND READY |
+| AVAX | 5.4722 | BEAR | 9 < 20 | 63.5 | TREND READY |
 | LINK | 7.3224 | BEAR | 9 < 20 | 72.8 | TREND READY |
-| XRP | 0.733000 | BEAR | 9 < 20 | 61.6 | TREND READY |
+| XRP | 0.735230 | BEAR | 9 < 20 | 60.0 | TREND READY |
