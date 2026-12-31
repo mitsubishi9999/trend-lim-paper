@@ -13,7 +13,7 @@
       "sl_dist": 1104.332839229722,
       "best_px": 51200.0,
       "entry_ts": 1798668000000,
-      "hours_held": 29,
+      "hours_held": 30,
       "risk_mult": 0.75
     },
     "ETH": {
@@ -25,7 +25,7 @@
       "sl_dist": 44.35904435934517,
       "best_px": 1653.1,
       "entry_ts": 1798675200000,
-      "hours_held": 5,
+      "hours_held": 6,
       "risk_mult": 0.75
     },
     "SOL": {
@@ -37,7 +37,7 @@
       "sl_dist": 1.616963948712364,
       "best_px": 62.044,
       "entry_ts": 1798675200000,
-      "hours_held": 5,
+      "hours_held": 6,
       "risk_mult": 0.75
     }
   },
@@ -620,5 +620,5 @@
     "20817": -1.9815490695113132,
     "20818": 0.0
   },
-  "last_update_utc": "2026-12-31 01:25 UTC"
+  "last_update_utc": "2026-12-31 01:30 UTC"
 }
