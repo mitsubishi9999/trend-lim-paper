@@ -13,7 +13,7 @@
       "sl_dist": 0.1370523842264527,
       "best_px": 5.2826,
       "entry_ts": 1798840800000,
-      "hours_held": 77,
+      "hours_held": 78,
       "risk_mult": 0.75
     },
     "LINK": {
@@ -25,7 +25,7 @@
       "sl_dist": 0.22107448403176053,
       "best_px": 7.0626,
       "entry_ts": 1798848000000,
-      "hours_held": 53,
+      "hours_held": 54,
       "risk_mult": 0.75
     },
     "XRP": {
@@ -37,7 +37,7 @@
       "sl_dist": 0.016347874631747705,
       "best_px": 0.71639,
       "entry_ts": 1798848000000,
-      "hours_held": 53,
+      "hours_held": 54,
       "risk_mult": 0.75
     }
   },
@@ -688,5 +688,5 @@
     "20819": -0.48192211782410216,
     "20820": 0.0
   },
-  "last_update_utc": "2027-01-02 05:25 UTC"
+  "last_update_utc": "2027-01-02 05:30 UTC"
 }
